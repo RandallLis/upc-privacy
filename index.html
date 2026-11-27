@@ -87,19 +87,23 @@
 
   <a id="english"></a>
   <h1>UPC Privacy Policy</h1>
-  <div class="meta">Last updated: 12 September 2026</div>
+  <div class="meta">Last updated: 27 November 2026</div>
   <p>UPC ("the app," "we," "us") is a prediction game for combat sports events. This policy explains what information we collect, why, and how it's handled.</p>
   <h2>Information We Collect</h2>
   <h3>Account information</h3>
   <p>When you create an account, we collect your email address and a display name you choose. Your password is never stored directly — it's securely handled by our authentication provider (Supabase). If you sign in with Apple or Google, we receive your email address and, where provided, your name from that provider.</p>
   <h3>Your picks</h3>
-  <p>When you make predictions on upcoming events, we store your selections (winner, method, round) tied to your account.</p>
+  <p>When you make predictions on upcoming events, we store your selections (winner, method, round) tied to your account. If you make champion picks, we store which fighter you picked for each division.</p>
   <h3>Leagues</h3>
   <p>If you create a league, we store the name you give it, the code people use to join it, and the fact that you created it. If you join one, we store your membership and the date you joined. Which leagues you belong to, and who else belongs to them, is visible to the other members of those leagues rather than to everyone using the app &mdash; though your display name, picks, and record are visible app-wide regardless, as described below.</p>
   <h3>Push notifications</h3>
-  <p>If you turn notifications on, your device gives us a push token — an identifier for that installation of the app, not for you personally. We store it with your account and pass it to Expo's push service, which delivers our notifications through Apple and Google. It is used only to alert you about new cards, picks locking, results, and someone joining a league you created. You can turn notifications off at any time in your device settings, and the token stops being used.</p>
+  <p>If you turn notifications on, your device gives us a push token — an identifier for that installation of the app, not for you personally. We store it with your account and pass it to Expo's push service, which delivers our notifications through Apple and Google. It is used only for UPC's own notifications: new cards, a reminder before each card and if a card is only half picked, picks locking, fight changes, results, awards, and someone joining a league you created. You can turn any of them off in the app, or all of them in your device settings, and the token stops being used.</p>
+  <h3>Live card on fight night</h3>
+  <p>If the live card is on, we send it updates during a card: the bout on now, your pick and your record. On iPhone, the Live Activity gives us a separate token that we send directly to Apple's push service. On Android, the updates arrive as notifications through the same push token as above. You can turn the live card off in the app's notification settings.</p>
+  <h3>App and device information</h3>
+  <p>When you open the app, we record which platform you use (iPhone or Android), the app version and build, and when you last opened it. We also store your device's time zone so reminders arrive at the right local time. This is not shown to other players. We use it to support the app and to time notifications.</p>
   <h3>Reports and blocks</h3>
-  <p>If you report or block another player, we store a record of who reported or blocked whom, so we can act on it and keep the block in place. This is used only for moderation.</p>
+  <p>If you report or block another player, we store a record of who reported or blocked whom, so we can act on it and keep the block in place. This is used only for moderation. We may also change or lock a display name that is offensive or impersonates someone.</p>
   <h3>Usage information</h3>
   <p>We do not collect analytics, tracking data, advertising identifiers, or location data.</p>
   <h2>How We Use Your Information</h2>
@@ -108,6 +112,7 @@
     <li>To display your display name and picks to other users of the app, for the purpose of the leaderboard and prediction game. This means your display name, your individual picks on each fight (including your specific winner, method, and round selections), and your win-loss record are all visible to anyone else using the app, not just people you know. This includes picks made before an event has started.</li>
     <li>To calculate and display leaderboard standings based on your picks</li>
     <li>To run the leagues you create or join, and to show standings within them to their members</li>
+    <li>To feature display names, records, ranks and pick percentages in UPC's own posts on Instagram, X and similar sites, such as season leaderboards. We never post your email or anything private. If you'd rather not be featured, email <a href="mailto:support@upcmma.com">support@upcmma.com</a></li>
   </ul>
   <h2>What We Don't Do</h2>
   <ul>
@@ -123,6 +128,7 @@
     <li><strong>Supabase</strong> — accounts, sign-in, and the database holding your profile and picks</li>
     <li><strong>Resend</strong>, which delivers through Amazon SES — sends account email such as confirmation and password reset. Receives your email address</li>
     <li><strong>Expo</strong> — delivers push notifications through Apple and Google. Receives your device push token</li>
+    <li><strong>Apple</strong> — delivers live card updates to the Live Activity on iPhone. Receives the Live Activity token</li>
     <li><strong>Cloudflare</strong> — hosts this page, and forwards email sent to our support address</li>
   </ul>
   <h2 id="delete-account">Your Rights &amp; Account Deletion</h2>
@@ -139,19 +145,23 @@
 
   <a id="francais"></a>
   <h1>Politique de confidentialité d'UPC</h1>
-  <div class="meta">Dernière mise à jour : 12 septembre 2026</div>
+  <div class="meta">Dernière mise à jour : 27 novembre 2026</div>
   <p>UPC (« l'application », « nous ») est un jeu de pronostics pour des événements de sports de combat. Cette politique explique quels renseignements nous recueillons, pourquoi, et comment ils sont traités.</p>
   <h2>Renseignements que nous recueillons</h2>
   <h3>Renseignements sur le compte</h3>
   <p>Lorsque vous créez un compte, nous recueillons votre adresse courriel et un nom d'affichage que vous choisissez. Votre mot de passe n'est jamais stocké directement — il est géré de façon sécurisée par notre fournisseur d'authentification (Supabase). Si vous vous connectez avec Apple ou Google, nous recevons votre adresse courriel et, le cas échéant, votre nom fourni par ce fournisseur.</p>
   <h3>Vos pronostics</h3>
-  <p>Lorsque vous faites des pronostics pour des événements à venir, nous enregistrons vos sélections (vainqueur, méthode, round) liées à votre compte.</p>
+  <p>Lorsque vous faites des pronostics pour des événements à venir, nous enregistrons vos sélections (vainqueur, méthode, round) liées à votre compte. Si vous faites des pronostics de champions, nous enregistrons le combattant choisi pour chaque catégorie.</p>
   <h3>Ligues</h3>
   <p>Si vous créez une ligue, nous conservons le nom que vous lui donnez, le code servant à s'y joindre et le fait que vous l'avez créée. Si vous vous joignez à une ligue, nous conservons votre adhésion et la date à laquelle vous vous y êtes joint. Les ligues auxquelles vous appartenez, et les autres personnes qui en font partie, sont visibles par les autres membres de ces ligues plutôt que par l'ensemble des utilisateurs de l'application &mdash; même si votre nom d'affichage, vos pronostics et votre fiche demeurent visibles dans toute l'application, comme décrit ci-dessous.</p>
   <h3>Notifications push</h3>
-  <p>Si vous activez les notifications, votre appareil nous fournit un jeton push — un identifiant de cette installation de l'application, et non de vous personnellement. Nous le conservons avec votre compte et le transmettons au service push d'Expo, qui achemine nos notifications via Apple et Google. Il sert uniquement à vous avertir des nouvelles cartes, de la fermeture des pronostics, des résultats et de l'arrivée d'une personne dans une ligue que vous avez créée. Vous pouvez désactiver les notifications à tout moment dans les réglages de votre appareil, et le jeton cesse d'être utilisé.</p>
+  <p>Si vous activez les notifications, votre appareil nous fournit un jeton push — un identifiant de cette installation de l'application, et non de vous personnellement. Nous le conservons avec votre compte et le transmettons au service push d'Expo, qui achemine nos notifications via Apple et Google. Il sert uniquement aux notifications d'UPC : nouvelles cartes, rappel avant chaque carte et si une carte n'est qu'à moitié remplie, fermeture des pronostics, changements de combats, résultats, récompenses et arrivée d'une personne dans une ligue que vous avez créée. Vous pouvez désactiver chacune d'elles dans l'application, ou toutes dans les réglages de votre appareil, et le jeton cesse d'être utilisé.</p>
+  <h3>Carte en direct le soir des combats</h3>
+  <p>Si la carte en direct est activée, nous lui envoyons des mises à jour pendant une carte : le combat en cours, votre pronostic et votre fiche. Sur iPhone, l'activité en direct nous fournit un jeton distinct que nous transmettons directement au service push d'Apple. Sur Android, les mises à jour arrivent sous forme de notifications au moyen du même jeton push que ci-dessus. Vous pouvez désactiver la carte en direct dans les réglages de notifications de l'application.</p>
+  <h3>Renseignements sur l'application et l'appareil</h3>
+  <p>Lorsque vous ouvrez l'application, nous enregistrons la plateforme utilisée (iPhone ou Android), la version et le numéro de build de l'application, et la date de votre dernière ouverture. Nous conservons aussi le fuseau horaire de votre appareil afin que les rappels arrivent à la bonne heure locale. Ces renseignements ne sont pas montrés aux autres joueurs. Ils servent au soutien de l'application et à l'envoi des notifications au bon moment.</p>
   <h3>Signalements et blocages</h3>
-  <p>Si vous signalez ou bloquez un autre joueur, nous conservons un enregistrement indiquant qui a signalé ou bloqué qui, afin de pouvoir y donner suite et de maintenir le blocage. Ces données servent uniquement à la modération.</p>
+  <p>Si vous signalez ou bloquez un autre joueur, nous conservons un enregistrement indiquant qui a signalé ou bloqué qui, afin de pouvoir y donner suite et de maintenir le blocage. Ces données servent uniquement à la modération. Nous pouvons aussi modifier ou verrouiller un nom d'affichage offensant ou qui usurpe l'identité de quelqu'un.</p>
   <h3>Renseignements d'utilisation</h3>
   <p>Nous ne recueillons aucune donnée analytique, aucune donnée de suivi, aucun identifiant publicitaire, ni aucune donnée de localisation.</p>
   <h2>Comment nous utilisons vos renseignements</h2>
@@ -160,6 +170,7 @@
     <li>Pour afficher votre nom d'affichage et vos pronostics aux autres utilisateurs de l'application, aux fins du classement et du jeu de pronostics. Cela signifie que votre nom d'affichage, vos pronostics individuels pour chaque combat (y compris vos choix précis de vainqueur, de méthode et de round) ainsi que votre fiche de victoires et défaites sont visibles par tout autre utilisateur de l'application, et pas seulement par les personnes que vous connaissez. Cela inclut les pronostics faits avant le début d'un événement.</li>
     <li>Pour calculer et afficher les classements en fonction de vos pronostics</li>
     <li>Pour faire fonctionner les ligues que vous créez ou auxquelles vous vous joignez, et afficher à leurs membres les classements au sein de celles-ci</li>
+    <li>Pour présenter des noms d'affichage, fiches, rangs et pourcentages de pronostics dans les publications d'UPC sur Instagram, X et sites semblables, comme les classements de la saison. Nous ne publions jamais votre adresse courriel ni rien de privé. Si vous préférez ne pas y figurer, écrivez à <a href="mailto:support@upcmma.com">support@upcmma.com</a></li>
   </ul>
   <h2>Ce que nous ne faisons pas</h2>
   <ul>
@@ -175,6 +186,7 @@
     <li><strong>Supabase</strong> — comptes, connexion et base de données contenant votre profil et vos pronostics</li>
     <li><strong>Resend</strong>, qui achemine par Amazon SES — envoie les courriels de compte, comme la confirmation et la réinitialisation du mot de passe. Reçoit votre adresse courriel</li>
     <li><strong>Expo</strong> — achemine les notifications push via Apple et Google. Reçoit le jeton push de votre appareil</li>
+    <li><strong>Apple</strong> — achemine les mises à jour de la carte en direct vers l'activité en direct sur iPhone. Reçoit le jeton de l'activité en direct</li>
     <li><strong>Cloudflare</strong> — héberge cette page et achemine les courriels envoyés à notre adresse de soutien</li>
   </ul>
   <h2>Vos droits et suppression de compte</h2>
